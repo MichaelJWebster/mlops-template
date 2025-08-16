@@ -28,7 +28,10 @@
 			"extensions": [
 				"ms-python.python",
 				"ms-python.vscode-pylance",
-				"GitHub.copilot"
+				"ms-toolsai.vscode-gpu",
+				"GitHub.copilot",
+				"GitHub.copilot-chat",
+				"ms-vscode.makefile-tools"
 			]
 		}
 	},
@@ -43,5 +46,9 @@
 	"remoteUser": "vscode",
 	"features": {
 		"azure-cli": "latest"
-	}
+	},
+	"runArgs": [
+		"--gpus",
+		"all"
+	]
 }
